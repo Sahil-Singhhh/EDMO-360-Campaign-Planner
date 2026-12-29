@@ -180,7 +180,7 @@ All compliance validation executes independently on the backend via `server/src/
 ## Local Setup (5 Commands)
 
 ```bash
-git clone <your-repo-url> && cd EDMO_360
+git clone https://github.com/Sahil-Singhhh/EDMO-360-Campaign-Planner.git && cd EDMO-360-Campaign-Planner
 npm run install:all
 cp server/.env.example server/.env && cp client/.env.example client/.env
 npm run seed
